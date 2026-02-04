@@ -1,0 +1,44 @@
+#chess{
+    display:grid;
+    grid-template-columns: repeat(8,80px);
+    grid-template-rows: repeat(8,80px);
+    
+    
+}
+.square{
+    width: 80px;
+    height: 80px;
+    color: #000;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    font-size:40px;
+}
+.square.white{
+    background-color: aliceblue;
+}
+.square.black{
+    background-color: gray;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    margin:auto;
+    flex-direction: column;
+    gap:20px;
+}
+#turn-display{
+    margin-bottom:20px;
+    font-size:24px;
+    font-weight:bold;
+    background-color: aliceblue;
+    
+}
+#reset-btn{
+    padding:10px 20px;
+    font-size:12px;
+    cursor:pointer;
+    margin-bottom:30px;
+}
